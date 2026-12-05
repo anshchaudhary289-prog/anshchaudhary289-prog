@@ -11,6 +11,7 @@
 <a href="https://leetcode.com/u/AnshChaudhary289"><img src="https://img.shields.io/badge/LeetCode-105%20solved-FFA116?logo=leetcode&logoColor=white" alt="LeetCode"/></a>
 <a href="https://www.credly.com/users/ansh-chaudhary.7e8182e3"><img src="https://img.shields.io/badge/Credly-Verified%20Badges-FF6B00?logo=credly&logoColor=white" alt="Credly"/></a>
 <a href="mailto:anshchaudhary280@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?logo=gmail&logoColor=white" alt="Email"/></a>
+<a href="https://anshchaudhary289-prog.github.io/aws-s3-portfolio/"><img src="https://img.shields.io/badge/Portfolio-Visit%20Site-FF9900?logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
 
 </div>
 
@@ -98,6 +99,7 @@ I build small, real systems end to end — from a FastAPI service and its Docker
 
 ## Contact
 
+- Portfolio: https://anshchaudhary289-prog.github.io/aws-s3-portfolio/
 - LinkedIn: https://www.linkedin.com/in/ansh-chaudhary-cse
 - GitHub: https://github.com/anshchaudhary289-prog
 
