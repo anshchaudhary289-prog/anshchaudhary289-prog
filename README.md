@@ -8,7 +8,7 @@
 
 <img src="https://komarev.com/ghpvc/?username=anshchaudhary289-prog&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views"/>
 <a href="https://www.linkedin.com/in/ansh-chaudhary-cse"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-<a href="https://leetcode.com/u/AnshChaudhary289"><img src="https://img.shields.io/badge/LeetCode-97%20solved-FFA116?logo=leetcode&logoColor=white" alt="LeetCode"/></a>
+<a href="https://leetcode.com/u/AnshChaudhary289"><img src="https://img.shields.io/badge/LeetCode-105%20solved-FFA116?logo=leetcode&logoColor=white" alt="LeetCode"/></a>
 <a href="https://www.credly.com/users/ansh-chaudhary.7e8182e3"><img src="https://img.shields.io/badge/Credly-Verified%20Badges-FF6B00?logo=credly&logoColor=white" alt="Credly"/></a>
 <a href="mailto:anshchaudhary280@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?logo=gmail&logoColor=white" alt="Email"/></a>
 
@@ -22,7 +22,7 @@ class AnshChaudhary:
     focus       = ["Cloud", "DevOps", "Backend"]
     building    = "CloudOps Pulse — monitoring API + Docker + K8s + Terraform + CI/CD"
     learning    = ["Kubernetes", "GitHub Actions", "Prometheus", "Linux"]
-    leetcode    = "97 solved (62 Easy · 34 Medium · 1 Hard) — daily streak practice"
+    leetcode    = "105 solved (70 Easy · 34 Medium · 1 Hard) — daily streak practice"
     looking_for = "Cloud / DevOps internships (joining Jan 2027)"
     location    = "Meerut, India"
 ```
