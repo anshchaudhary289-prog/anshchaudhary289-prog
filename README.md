@@ -8,7 +8,7 @@
 
 <img src="https://komarev.com/ghpvc/?username=anshchaudhary289-prog&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views"/>
 <a href="https://www.linkedin.com/in/ansh-chaudhary-cse"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-<a href="https://leetcode.com/u/AnshChaudhary289"><img src="https://img.shields.io/badge/LeetCode-193%20solved-FFA116?logo=leetcode&logoColor=white" alt="LeetCode"/></a>
+<a href="https://leetcode.com/u/AnshChaudhary289"><img src="https://img.shields.io/badge/LeetCode-201%20solved-FFA116?logo=leetcode&logoColor=white" alt="LeetCode"/></a>
 <a href="https://www.credly.com/users/ansh-chaudhary.7e8182e3"><img src="https://img.shields.io/badge/Credly-Verified%20Badges-FF6B00?logo=credly&logoColor=white" alt="Credly"/></a>
 <a href="mailto:anshchaudhary280@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?logo=gmail&logoColor=white" alt="Email"/></a>
 <a href="https://anshchaudhary289-prog.github.io/aws-s3-portfolio/"><img src="https://img.shields.io/badge/Portfolio-Visit%20Site-FF9900?logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
@@ -23,14 +23,14 @@ class AnshChaudhary:
     focus       = ["Cloud", "DevOps", "Backend"]
     building    = "CloudOps Pulse — monitoring API + Docker + K8s + Terraform + CI/CD"
     learning    = ["Kubernetes", "GitHub Actions", "Prometheus", "Linux"]
-    leetcode    = "193 solved (133 Easy · 59 Medium · 1 Hard) — daily streak practice"
+    leetcode    = "201 solved (140 Easy · 60 Medium · 1 Hard) — daily streak practice"
     looking_for = "Cloud / DevOps internships (joining Jan 2027)"
     location    = "Meerut, India"
 ```
 
 I build small, real systems end to end — from a FastAPI service and its Docker image to the CI pipeline that tests it and the Terraform that puts it on AWS. My final-year group project, **StockFlow**, is also my first research paper, where I am first author.
 
-🔭 **Currently:** shipping CloudOps Pulse (21 commits, 20 passing tests) · 🌱 On a structured DevOps learning track · 🎯 Target: a Cloud/DevOps internship starting Jan 2027
+🔭 **Currently:** shipping CloudOps Pulse (21 commits, 35 passing tests) · 🌱 On a structured DevOps learning track · 🎯 Target: a Cloud/DevOps internship starting Jan 2027
 
 ## GitHub stats
 
@@ -81,7 +81,7 @@ I build small, real systems end to end — from a FastAPI service and its Docker
 
 | Project | What it is |
 |---|---|
-| [CloudOps Pulse](https://github.com/anshchaudhary289-prog/Cloudops-Pulse) | Production-style uptime/health monitoring API — FastAPI + Docker + Kubernetes manifests + Grafana dashboard + GitHub Actions CI/CD (20 pytest tests) + Prometheus metrics & alerts + Terraform for AWS EC2/S3 |
+| [CloudOps Pulse](https://github.com/anshchaudhary289-prog/Cloudops-Pulse) | Production-style uptime/health monitoring API — FastAPI + Docker + Kubernetes manifests + Grafana dashboard + GitHub Actions CI/CD (35 pytest tests) + Prometheus metrics & alerts + Terraform for AWS EC2/S3 |
 | [DairyTrack](https://github.com/anshchaudhary289-prog/DairyTrack) | Offline-first PWA for daily buffalo-milk sales records — morning/evening entries, per-customer rates, monthly accounts. **Live:** https://anshchaudhary289-prog.github.io/DairyTrack/ |
 | [StockFlow](https://github.com/anshchaudhary289-prog/StockFlow) | AI-assisted invoice extraction & inventory automation for SME ERPs (GSTIN validation + risk scoring). Team Auto-Stack group project — I am first author of the research paper and lead the documentation, testing and ongoing development in my working copy |
 | [FilterGuard](https://github.com/anshchaudhary289-prog/atomquest-filterguard) | Software-only predictive monitoring for water-purifier filter failure, built for Atomberg atomQUEST 2026 (Track 2) with Team Code&Design — gradient-boosting model estimates failure risk within the next seven days from synthetic TDS/flow/pressure trends |
