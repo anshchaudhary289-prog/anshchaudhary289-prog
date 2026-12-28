@@ -30,7 +30,7 @@ class AnshChaudhary:
 
 I build small, real systems end to end — from a FastAPI service and its Docker image to the CI pipeline that tests it and the Terraform that puts it on AWS. My final-year group project, **StockFlow**, is also my first research paper, where I am first author.
 
-🔭 **Currently:** shipping CloudOps Pulse (21 commits, 35 passing tests) · 🌱 On a structured DevOps learning track · 🎯 Target: a Cloud/DevOps internship starting Jan 2027
+🔭 **Currently:** shipping CloudOps Pulse (30 commits, 37 passing tests) · 🌱 On a structured DevOps learning track · 🎯 Target: a Cloud/DevOps internship starting Jan 2027
 
 ## GitHub stats
 
@@ -81,11 +81,11 @@ I build small, real systems end to end — from a FastAPI service and its Docker
 
 | Project | What it is |
 |---|---|
-| [CloudOps Pulse](https://github.com/anshchaudhary289-prog/Cloudops-Pulse) | Production-style uptime/health monitoring API — FastAPI + Docker + Kubernetes manifests + Grafana dashboard + GitHub Actions CI/CD (35 pytest tests) + Prometheus metrics & alerts + Terraform for AWS EC2/S3 |
+| [CloudOps Pulse](https://github.com/anshchaudhary289-prog/Cloudops-Pulse) | Production-style uptime/health monitoring API — FastAPI + Docker + Kubernetes manifests + Grafana dashboard + GitHub Actions CI/CD (37 pytest tests) + Prometheus metrics & alerts + Terraform for AWS EC2/S3 |
 | [DairyTrack](https://github.com/anshchaudhary289-prog/DairyTrack) | Offline-first PWA for daily buffalo-milk sales records — morning/evening entries, per-customer rates, monthly accounts. **Live:** https://anshchaudhary289-prog.github.io/DairyTrack/ |
 | [StockFlow](https://github.com/anshchaudhary289-prog/StockFlow) | AI-assisted invoice extraction & inventory automation for SME ERPs (GSTIN validation + risk scoring). Team Auto-Stack group project — I am first author of the research paper and lead the documentation, testing and ongoing development in my working copy |
-| [FilterGuard](https://github.com/anshchaudhary289-prog/atomquest-filterguard) | Software-only predictive monitoring for water-purifier filter failure, built for Atomberg atomQUEST 2026 (Track 2) with Team Code&Design — gradient-boosting model estimates failure risk within the next seven days from synthetic TDS/flow/pressure trends |
-| [TaskFlow Pro](https://github.com/anshchaudhary289-prog/taskflow-pro) | DAG-based, dependency-aware Kanban engine — tasks unblock automatically when their dependencies complete |
+| [FilterGuard](https://github.com/anshchaudhary289-prog/atomquest-filterguard) | Software-only predictive monitoring for water-purifier filter failure, built for Atomberg atomQUEST 2026 (Track 2) with Team Code&Design — gradient-boosting model estimates failure risk within the next seven days from synthetic TDS/flow/pressure trends (64 tests) |
+| [TaskFlow Pro](https://github.com/anshchaudhary289-prog/taskflow-pro) | DAG-based, dependency-aware Kanban engine — tasks unblock automatically when their dependencies complete (23 tests) |
 | [AWS S3 Portfolio](https://github.com/anshchaudhary289-prog/aws-s3-portfolio) · [EC2 Web Server](https://github.com/anshchaudhary289-prog/aws-ec2-webserver) | My first hands-on AWS builds — a redesigned portfolio site on S3 static hosting (projects, skills & certifications), and a Linux web server on EC2 with security groups & SSH |
 
 ## Certifications
